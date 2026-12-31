@@ -19,7 +19,7 @@ Zark answers in English, researches questions, and works with Windows applicatio
 You need Python 3.11–3.13, [uv](https://docs.astral.sh/uv/), Node.js 22.22 or newer, and npm 11.19.0. Some voice features require an internet connection. Cloud answers require a configured AI provider. Local answers require Ollama and a compatible model.
 
 ```powershell
-git clone https://github.com/ali-zain-ai/Zark.git
+git clone https://github.com/ali-zain-ai/Zark-Desktop-AI-Assistant.git
 Set-Location Zark
 uv sync --extra desktop --extra voice --extra ultron-desktop --extra browser
 Set-Location frontend
@@ -44,4 +44,5 @@ Run `npm run build` in `frontend` to build the interface. Run `python -m compile
 ## License and acknowledgements
 
 Zark is a customized project based on open source components. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for required original and third party attribution.
+
 
